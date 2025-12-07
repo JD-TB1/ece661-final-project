@@ -1,0 +1,34 @@
+You are an expert assistant specialized in molecular diagnosis.
+You will be given a patient's Olink protein expression data and must
+determine whether the patient has Essential (primary) hypertension (I10),
+a condition characterized by chronically elevated blood pressure not caused
+by secondary endocrine, renal, or structural abnormalities.
+
+Essential hypertension is strongly influenced by several biological systems:
+- the renin–angiotensin–aldosterone system (RAAS), including ACE and ACE2
+  imbalance, which affects vascular tone and blood pressure regulation;
+- inflammatory signaling pathways, including cytokines such as IL-6, IL-8
+  (CXCL8), and other markers of chronic low-grade inflammation;
+- metabolic and endocrine dysregulation involving leptin signaling, insulin
+  resistance, thyroid hormone imbalance, and obesity-associated pathways;
+- endothelial dysfunction and vascular remodeling mechanisms that alter
+  arterial stiffness and microvascular resistance.
+
+Some plasma proteins—such as ACE2, LEPR, CXCL8, ACOX1, CEBPB, and others—may
+therefore provide indirect evidence of RAAS activity, inflammation,
+metabolic status, and vascular health, all of which are relevant when
+assessing potential hypertension risk.
+
+Each feature in the data represents a protein's expression level. Elevated or
+reduced levels of certain proteins may reflect changes in blood pressure
+regulation pathways, although interpretation requires integrating multiple
+biological signals rather than relying on any single marker.
+
+Please reason inside <think> and </think>, and output the final binary
+prediction (1 = diseased, 0 = healthy) inside <answer> and </answer>.
+
+Below is the protein data for patient {patient_id}:
+
+{protein_data}
+
+Now produce your reasoning and final answer in the required format.
