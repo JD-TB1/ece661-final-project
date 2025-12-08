@@ -24,10 +24,10 @@ model, tokenizer = FastLanguageModel.from_pretrained(
 )
 
 
-model = PeftModel.from_pretrained(model, "/home/users/bh280/work_bh280/experiment_checkpoints/BioStats/trl_rl_E78_20_proteins_new_reward_function/checkpoint-1250")
+model = PeftModel.from_pretrained(model, "/home/users/bh280/work_bh280/experiment_checkpoints/BioStats/trl_rl_I10_20_proteins_new_reward_function/checkpoint-1250")
 # model.load_lora_weights("./outputs/checkpoint-250")
 
-DATASET_FILE = "/home/users/bh280/work_bh280/Datasets/BioStats/training_data/reasoning_prompt_dataset_E78_20_proteins.json"
+DATASET_FILE = "/home/users/bh280/work_bh280/Datasets/BioStats/training_data/reasoning_prompt_dataset_I10_20_proteins.json"
 SYSTEM_PROMPT = ""
 
 def format_fn(x):
