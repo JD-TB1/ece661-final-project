@@ -46,7 +46,7 @@ model = FastLanguageModel.get_peft_model(
 """
 Data format and reward function.
 """
-DATASET_FILE = "/home/users/bh280/work_bh280/Datasets/BioStats/training_data/reasoning_prompt_dataset_E78_20_proteins_RL_selected.json"
+DATASET_FILE = "/home/users/bh280/work_bh280/Datasets/BioStats/training_data/reasoning_prompt_dataset_I10_20_proteins_RL_selected.json"
 
 SYSTEM_PROMPT = ""
 
