@@ -40,10 +40,10 @@ PROTEIN_PATHS = [
 
 # Template for reasoning prompts with placeholders for patient data.
 PROMPT_TEMPLATE_PATH = "/Users/jayding/Desktop/DUKE/Research/BioStats_Lynn/Reasoning_Model_New/scripts 2/reasoning_prompt_template.txt"
-OUTPUT_JSON_PATH = "reasoning_prompt_dataset_R074.json"
+OUTPUT_JSON_PATH = "reasoning_prompt_dataset_I10.json"
 
 # ICD code for the target disease.
-TARGET_DISEASE = "R074"
+TARGET_DISEASE = "I10"
 
 
 # ---------------------------------------------------------------------
