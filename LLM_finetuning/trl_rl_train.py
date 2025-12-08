@@ -168,7 +168,7 @@ training_args = GRPOConfig(
     save_steps = 250,
     max_grad_norm = 0.1,
     report_to = "none", # Can use Weights & Biases
-    output_dir = "/home/users/bh280/work_bh280/experiment_checkpoints/BioStats/trl_rl_E78_20_proteins_RL_selected_JSLMedLlama3_test",
+    output_dir = "/home/users/bh280/work_bh280/experiment_checkpoints/BioStats/trl_rl_I10_20_proteins_RL_selected_JSLMedLlama3_test",
 )
 
 trainer = GRPOTrainer(
