@@ -22,7 +22,7 @@ Initialize the model.
 # "unsloth/Qwen2.5-7B-Instruct"
 # "johnsnowlabs/JSL-MedLlama-3-8B-v2.0"
 model, tokenizer = FastLanguageModel.from_pretrained(
-    model_name = "johnsnowlabs/JSL-MedLlama-3-8B-v2.0",
+    model_name = "unsloth/Qwen2.5-7B-Instruct",
     max_seq_length = max_seq_length,
     load_in_4bit = True, # False for LoRA 16bit
     fast_inference = False, # Enable vLLM fast inference
