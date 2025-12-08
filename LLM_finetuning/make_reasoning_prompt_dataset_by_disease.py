@@ -17,7 +17,7 @@ DATA_DIR = "/Users/jayding/Desktop/DUKE/Research/BioStats_Lynn/Reasoning_Model_N
 
 # Number of proteins to sample when SELECTION_MODE="random".
 NUM_PROTEINS_SAMPLE = 20
-SELECTION_MODE = "random"          # "random" or "fixed".
+SELECTION_MODE = "fixed"          # "random" or "fixed".
 PROTEIN_LIST_PATH = "selected_proteins.txt"
 
 random.seed(42)
